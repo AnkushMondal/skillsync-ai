@@ -2,7 +2,7 @@ import axios from "axios"
 
 
 const api = axios.create({
-    baseURL: "http://localhost:3000",
+    baseURL: "http://skillsync-ai.duckdns.org",
     // Enable credentials for cross-origin requests for cookies and authentication
     withCredentials: true
 })
